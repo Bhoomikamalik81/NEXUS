@@ -461,6 +461,126 @@
         font-size: 0.8rem;
         line-height: 1.5;
     }
+
+    /* Responsive Design */
+
+    @media (max-width: 768px) {
+        .container {
+            padding: 0 24px;
+        }
+
+        .nav {
+            height: auto;
+            padding: 20px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .nav-links {
+            order: 3;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .hero {
+            min-height: 75vh;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+        }
+
+        .section-head h2 {
+            font-size: 2rem;
+        }
+
+        .overview-grid {
+            gap: 30px;
+        }
+
+        .mentor-card {
+            flex: 1 1 220px;
+        }
+
+        .agenda-item {
+            gap: 18px;
+        }
+
+        .registration-box {
+            padding: 28px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .container {
+            padding: 0 18px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        .nav {
+            justify-content: center;
+        }
+
+        .nav-links {
+            gap: 14px;
+            font-size: 0.85rem;
+        }
+
+        .register-btn {
+            padding: 9px 16px;
+        }
+
+        .hero h1 {
+            font-size: 2.7rem;
+        }
+
+        .hero-meta {
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .hero-ctas {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero-ctas a {
+            width: 100%;
+            max-width: 260px;
+        }
+
+        .section-head h2 {
+            font-size: 1.7rem;
+        }
+
+        .overview-item {
+            flex: 1 1 130px;
+        }
+
+        .agenda-item {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .mentor-card,
+        .domain-card {
+            flex: 1 1 100%;
+        }
+
+        .registration-box {
+            padding: 22px 16px;
+        }
+    }
     </style>
 </head>
 <body>
@@ -583,35 +703,35 @@
                         HTML, CSS, responsive layout, deploying your first page
                     </div>
                 </div>
-            </div>
 
-            <div class="mentor-card">
-                <div class="avatar">AD</div>
-                <h3>App Development</h3>
-                <div class="mentor-role">From install to your first working app</div>
-                <div class="mentor-topic">
-                    <span class="tag">COVERS</span>
-                    App basics, screens & navigation, building on your phone
+                <div class="mentor-card">
+                    <div class="avatar">AD</div>
+                    <h3>App Development</h3>
+                    <div class="mentor-role">From install to your first working app</div>
+                    <div class="mentor-topic">
+                        <span class="tag">COVERS</span>
+                        App basics, screens & navigation, building on your phone
+                    </div>
                 </div>
-            </div>
 
-            <div class="mentor-card">
-                <div class="avatar">ML</div>
-                <h3>Machine Learning</h3>
-                <div class="mentor-role">Python basics through your first model</div>
-                <div class="mentor-topic">
-                    <span class="tag">COVERS</span>
-                    Python essentials, data basics, training a simple model
+                <div class="mentor-card">
+                    <div class="avatar">ML</div>
+                    <h3>Machine Learning</h3>
+                    <div class="mentor-role">Python basics through your first model</div>
+                    <div class="mentor-topic">
+                        <span class="tag">COVERS</span>
+                        Python essentials, data basics, training a simple model
+                    </div>
                 </div>
-            </div>
 
-            <div class="mentor-card">
-                <div class="avatar">DS</div>
-                <h3>Designing</h3>
-                <div class="mentor-role">Design thinking for people who "can't design"</div>
-                <div class="mentor-topic">
-                    <span class="tag">COVERS</span>
-                    Layout, color, typography, your first UI mockup
+                <div class="mentor-card">
+                    <div class="avatar">DS</div>
+                    <h3>Designing</h3>
+                    <div class="mentor-role">Design thinking for people who "can't design"</div>
+                    <div class="mentor-topic">
+                        <span class="tag">COVERS</span>
+                        Layout, color, typography, your first UI mockup
+                    </div>
                 </div>
             </div>
         </div>    
