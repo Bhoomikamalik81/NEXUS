@@ -462,6 +462,59 @@
         line-height: 1.5;
     }
 
+    /* Smooth hover effects */
+    .mentor-card {
+        transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .register-btn,
+    .btn-primary,
+    .btn-ghost {
+        transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Button hover effects */
+    .register-btn:hover,
+    .btn-primary:hover {
+        background: #FF6B5C;
+        transform: translateY(-2px);
+    }
+
+    .btn-ghost:hover {
+        border-color: #2E5CFF;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+    }
+
+    /* Navigation hover */
+    .nav-links a {
+        transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: #FF6B5C;
+    }
+
+    /* Keyboard accessibility */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+        outline: 2px solid #2E5CFF;
+        outline-offset: 4px;
+    }
+
+    /* Reduce animation for users who prefer less motion */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+
     /* Responsive Design */
 
     @media (max-width: 768px) {
